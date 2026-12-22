@@ -15,9 +15,10 @@ Concept Problem formula
 - Below are the solver constraints: The total summation volumes of all items must be less than or equal to the bin volume
 -       ∑(𝑤𝑖 ∗ℎ𝑖 ∗𝑑𝑖) ≤ 𝑊 ∗𝐷 ∗𝐻
 - The bin volume and the total volume difference should be minimized
--       (𝑾∗𝑯∗𝑫) = ∑(𝑤𝑖 ∗ℎ𝑖 ∗𝑑𝑖〗)
+-       minimise (𝑾∗𝑯∗𝑫) − ∑(𝑤𝑖 ∗ℎ𝑖 ∗𝑑𝑖)
 
 Data creation and Assumptions
+- The data in this repo is synthetic. The original KTH project applied the same approach to a manufacturer's real order and box data.
 - 100 customers with a random number of order items are created
 - The items have random dimension ranging between 10cm to 50cm in Width (wi), Depth (di), and Height (hi). 
 - The bins allocated going to be the biggest bin that would fit all items, with the highest fill rate
